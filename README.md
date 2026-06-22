@@ -1,22 +1,38 @@
-<div align="center">
+<table border="0">
+<tr>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:161b22,100:1f6feb&height=180&section=header&text=Karlapudi%20Maneesh&fontSize=48&fontColor=e6edf3&animation=fadeIn&fontAlignY=40&desc=Aspiring%20Data%20Engineer%20%7C%20Data%20Analyst%20%7C%20Cloud%20%26%20ETL%20Enthusiast&descAlignY=60&descColor=8b949e&descSize=16" />
+<td width="60%" valign="middle">
 
-<br/>
+# Hi 👋, I'm Karlapudi Maneesh
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Aspiring+Data+Engineer;Data+Analytics+Enthusiast;Building+End-to-End+Data+Pipelines;Turning+Raw+Data+into+Insights;Python+%7C+SQL+%7C+Airflow+%7C+AWS)](https://git.io/typing-svg)
+### Aspiring Data Engineer | Data Analyst
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=Aspiring+Data+Engineer;Data+Analytics+Enthusiast;Building+End-to-End+Data+Pipelines;Turning+Raw+Data+Into+Insights;Python+%7C+SQL+%7C+AWS+%7C+Airflow" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maneeshkarlapudi)
-[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maneesh6531)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maneesh6531@gmail.com)
+<br><br>
 
-<br/>
+<a href="https://www.linkedin.com/in/maneeshkarlapudi">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
 
-![Visitor Count](https://komarev.com/ghpvc/?username=maneesh6531&label=Profile+Views&color=1f6feb&style=flat-square)
+<a href="https://github.com/maneesh6531">
+  <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
-</div>
+<a href="mailto:maneesh6531@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+</td>
+
+<td width="40%" align="center" valign="middle">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="Coding GIF"/>
+
+</td>
+
+</tr>
+</table>
 
 ---
 
