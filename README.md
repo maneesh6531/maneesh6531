@@ -140,41 +140,7 @@
 
 ---
 
-## 🏗️ Data Pipeline Architecture
 
-<div align="center">
-
-```
-┌─────────────────────────────────────────────────┐
-│              DATA PIPELINE ARCHITECTURE          │
-├─────────────────────────────────────────────────┤
-│                                                 │
-│   🌐  FastAPI          ← Data Ingestion Layer   │
-│          │                                      │
-│          ▼                                      │
-│   🗄️  PostgreSQL       ← Staging Database       │
-│          │                                      │
-│          ▼                                      │
-│   ✈️  Apache Airflow   ← Orchestration / DAGs   │
-│          │                                      │
-│          ▼                                      │
-│   ☁️  AWS S3           ← Raw Data Lake          │
-│          │                                      │
-│          ▼                                      │
-│   🔧  AWS Glue         ← ETL Transformation     │
-│          │                                      │
-│          ▼                                      │
-│   🔍  AWS Athena       ← Serverless Querying    │
-│          │                                      │
-│          ▼                                      │
-│   📊  Power BI         ← Business Insights      │
-│                                                 │
-└─────────────────────────────────────────────────┘
-```
-
-</div>
-
----
 
 ## 🚀 Featured Projects
 
@@ -267,7 +233,6 @@
 |:-----|:------:|
 | ⚡ PySpark — Distributed Data Processing | 🔄 Learning |
 | 🏛️ Data Warehousing — Dimensional Modeling | 🔄 Learning |
-| 🐳 Docker — Containerized Pipelines | 🔄 Learning |
 | 🔧 CI/CD — Pipeline Automation | 🔄 Learning |
 | 📊 Advanced SQL — Window Functions & Optimization | 🔄 Learning |
 | ☁️ AWS Data Engineering — Full Ecosystem | 🔄 Learning |
