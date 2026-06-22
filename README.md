@@ -9,7 +9,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=Aspiring+Data+Engineer;Data+Analytics+Enthusiast;Building+End-to-End+Data+Pipelines;Turning+Raw+Data+Into+Insights;Python+%7C+SQL+%7C+AWS+%7C+Airflow" />
 
-<br><br>
+<br>
+
+<p align="center">
 
 <a href="https://www.linkedin.com/in/maneeshkarlapudi">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
@@ -22,6 +24,8 @@
 <a href="mailto:maneesh6531@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
+
+</p>
 
 </td>
 
