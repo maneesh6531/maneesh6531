@@ -42,11 +42,11 @@
 
 ## 👨‍💻 About Me
 
-- 🔧 Passionate about **Data Engineering** — designing pipelines that move, transform, and serve data at scale
-- ☁️ Building cloud-based **ETL solutions** with **Apache Airflow**, **AWS**, and **PySpark**
-- 📊 Creating actionable **business insights** with **Power BI** and advanced **SQL**
-- 🎓 B.Tech CSE student at **Lovely Professional University**
-- 🚀 Actively seeking **Data Engineering** and **Analytics** internships & entry-level roles
+- 🔧 Passionate about Data Engineering, building scalable data pipelines and efficient ETL workflows.
+- ☁️ Developing cloud-based data solutions using Apache Airflow, AWS, and modern data platforms.
+- 📊 Transforming raw data into actionable insights through Power BI, SQL, and data analytics.
+- 🎓 B.Tech Computer Science student at Lovely Professional University.
+- 🚀 Seeking opportunities in Data Engineering, Data Analytics, and Business Intelligence.
 
 ---
 
@@ -206,20 +206,12 @@
 
 ---
 
-## 📈 GitHub Analytics
+
+## 📈 GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=maneesh6531&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&bg_color=0d1117" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=maneesh6531&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=ff6b35&currStreakLabel=58a6ff" />
-
-<br/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maneesh6531&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" />
-
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=maneesh6531&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=maneesh6531&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb" />
 
 </div>
 
@@ -231,11 +223,11 @@
 
 | Area | Status |
 |:-----|:------:|
-| ⚡ PySpark — Distributed Data Processing | 🔄 Learning |
-| 🏛️ Data Warehousing — Dimensional Modeling | 🔄 Learning |
-| 🔧 CI/CD — Pipeline Automation | 🔄 Learning |
-| 📊 Advanced SQL — Window Functions & Optimization | 🔄 Learning |
-| ☁️ AWS Data Engineering — Full Ecosystem | 🔄 Learning |
+| ☁️ Azure Databricks | 🔄 Learning |
+| ❄️ Snowflake | 🔄 Learning |
+| 🔧 CI/CD & Pipeline Automation | 🔄 Learning |
+| 📊 Advanced SQL & Query Optimization | 🔄 Learning |
+| ☁️ AWS Data Engineering Ecosystem | 🔄 Learning |
 
 </div>
 
