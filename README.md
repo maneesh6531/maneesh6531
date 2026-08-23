@@ -5,7 +5,7 @@
 
 # Hi 👋, I'm Karlapudi Maneesh
 
-### Aspiring Data Engineer | Data Analyst
+### Aspiring Machine Learning Engineer | Data Engineer | Data Analyst
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=Aspiring+Data+Engineer;Data+Analytics+Enthusiast;Building+End-to-End+Data+Pipelines;Turning+Raw+Data+Into+Insights;Python+%7C+SQL+%7C+AWS+%7C+Airflow" />
 
@@ -46,7 +46,7 @@
 - ☁️ Developing cloud-based data solutions using Apache Airflow, AWS, and modern data platforms.
 - 📊 Transforming raw data into actionable insights through Power BI, SQL, and data analytics.
 - 🎓 B.Tech Computer Science student at Lovely Professional University.
-- 🚀 Seeking opportunities in Data Engineering, Data Analytics, and Business Intelligence.
+- 🚀 Seeking opportunities in Machine Learning Engineer, Data Engineering, Data Analytics, and Business Intelligence.
 
 ---
 
