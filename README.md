@@ -5,7 +5,7 @@
 
 # Hi 👋, I'm Karlapudi Maneesh
 
-### Aspiring Machine Learning Engineer | Data Engineer | Data Analyst
+### Aspiring Data Engineer | Machine Learning Engineer | Data Analyst
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=Aspiring+Data+Engineer;Data+Analytics+Enthusiast;Building+End-to-End+Data+Pipelines;Turning+Raw+Data+Into+Insights;Python+%7C+SQL+%7C+AWS+%7C+Airflow" />
 
@@ -47,44 +47,6 @@
 - 📊 Transforming raw data into actionable insights through Power BI, SQL, and data analytics.
 - 🎓 B.Tech Computer Science student at Lovely Professional University.
 - 🚀 Seeking opportunities in Machine Learning Engineer, Data Engineering, Data Analytics, and Business Intelligence.
-
----
-
-## 🗺️ Data Journey
-
-<div align="center">
-
-```
-╔══════════════════════════════════╗
-║         📥  RAW DATA             ║
-╚══════════════╦═══════════════════╝
-               ▼
-╔══════════════════════════════════╗
-║     🔄  ETL PIPELINES            ║
-║     Airflow · Python · PySpark   ║
-╚══════════════╦═══════════════════╝
-               ▼
-╔══════════════════════════════════╗
-║     ☁️  CLOUD STORAGE            ║
-║     AWS S3 · AWS Glue            ║
-╚══════════════╦═══════════════════╝
-               ▼
-╔══════════════════════════════════╗
-║     🏛️  DATA WAREHOUSING         ║
-║     Athena · Star Schema · SQL   ║
-╚══════════════╦═══════════════════╝
-               ▼
-╔══════════════════════════════════╗
-║     📊  ANALYTICS                ║
-║     Power BI · DAX · EDA         ║
-╚══════════════╦═══════════════════╝
-               ▼
-╔══════════════════════════════════╗
-║     💡  BUSINESS INSIGHTS        ║
-╚══════════════════════════════════╝
-```
-
-</div>
 
 ---
 
